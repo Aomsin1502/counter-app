@@ -1,0 +1,46 @@
+body {
+  font-family: Tahoma, sans-serif;
+  text-align: center;
+  padding: 50px;
+  background-color: #f8f8f8;
+}
+
+/* ปุ่มปกติ */
+button {
+  margin: 10px;
+  padding: 12px 24px;
+  font-size: 18px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* ปุ่มรีเซ็ต */
+button.reset {
+  border: 2px solid #c0392b;
+  color: #c0392b;
+  background-color: #fff;
+}
+button.reset:hover {
+  background-color: #c0392b;
+  color: #fff;
+}
+
+/* ข้อความ counter */
+#counter {
+  font-size: 20px;
+  margin: 20px 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+/* เอฟเฟกต์เด้ง */
+#counter.bump {
+  transform: scale(1.4);
+  color: #2980b9;
+}
